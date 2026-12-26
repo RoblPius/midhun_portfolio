@@ -95,7 +95,13 @@ function ProjectBody({ project, titleDelay = 0.25 }: { project: Project; titleDe
               setLightbox(index);
             }}
           >
-            <LoadImg src={img.thumb} alt="" loading="lazy" />
+            <LoadImg
+              src={img.thumb}
+              alt=""
+              loading={index < 6 ? 'eager' : 'lazy'}
+              fetchPriority={index === 0 ? 'high' : undefined}
+              decoding="async"
+            />
           </button>
         ))}
       </div>
