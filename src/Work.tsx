@@ -99,7 +99,6 @@ function ProjectBody({ project, titleDelay = 0.25 }: { project: Project; titleDe
               src={img.thumb}
               alt=""
               loading={index < 6 ? 'eager' : 'lazy'}
-              fetchPriority={index === 0 ? 'high' : undefined}
               decoding="async"
             />
           </button>
@@ -198,15 +197,26 @@ function MobileReel({ active, onActive }: { active: number; onActive: (index: nu
   useEffect(() => {
     const root = ref.current;
     if (!root) return;
+    const visibility = new Map<Element, number>();
     const observer = new IntersectionObserver(
       (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) onActive(Number((entry.target as HTMLElement).dataset.index));
+        entries.forEach((entry) => visibility.set(entry.target, entry.isIntersecting ? entry.intersectionRatio : 0));
+        let mostVisible: Element | null = null;
+        let maxRatio = 0;
+        visibility.forEach((ratio, slide) => {
+          if (ratio > maxRatio) {
+            mostVisible = slide;
+            maxRatio = ratio;
+          }
         });
+        if (mostVisible && maxRatio >= 0.6) onActive(Number((mostVisible as HTMLElement).dataset.index));
       },
       { root, threshold: 0.6 },
     );
-    root.querySelectorAll('[data-index]').forEach((slide) => observer.observe(slide));
+    root.querySelectorAll('[data-index]').forEach((slide) => {
+      visibility.set(slide, 0);
+      observer.observe(slide);
+    });
     return () => observer.disconnect();
   }, [onActive]);
 

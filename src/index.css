@@ -472,10 +472,13 @@ h2 span { color: var(--muted); }
   .w-proj__head { grid-template-columns: 1fr; }
   .w-masonry { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .w-next { flex-direction: column; align-items: stretch; }
+  .w-reel__visual, .w-reel__info { animation: none; }
 }
 @media (prefers-reduced-motion: reduce) {
-  .m3 *, .w-reel__poster, .w-reel__hint, .w-masonry button::before { animation-play-state: paused !important; }
+  .w-reel__poster, .w-reel__hint, .w-masonry button::before { animation-play-state: paused !important; }
   .w-fan__label b { animation: none !important; }
   .w-enter-scene, .w-panel-enter, .w-masonry button, .lines > span, .m3-trail .m3-card, .m3-reveal .m3-card { animation-duration: .01s !important; }
+  .m3-trail .m3-card { animation: none; opacity: 1; }
+  .w-reel__slide.is-active .w-reel__poster { opacity: 1; scale: 1; }
   .w-reel__info, .w-reel__visual { animation: none !important; }
 }
