@@ -244,7 +244,13 @@ function Home() {
             </div>
             <p className="project-intro">Posters, identities and visual worlds made to be remembered.</p>
           </div>
-          <div className="project-grid">
+          <div
+            className="project-grid"
+            role="region"
+            aria-label="Selected project carousel"
+            aria-roledescription="carousel"
+            tabIndex={0}
+          >
             {homeProjectIds.map((id) => projects.find((project) => project.id === id)!).map((project, index) => {
               const { cover } = project;
               // The third card uses a hand-picked picture instead of the project's cover

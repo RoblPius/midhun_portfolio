@@ -211,9 +211,15 @@ h2 span { color: var(--muted); }
   .about-section { grid-template-columns: 1fr; gap: 33px; }
   .about-copy { padding-top: 0; }
   .about-cta { align-items: flex-start; }
-  .section-heading-row { display: block; }
+  .projects-section { display: flex; flex-direction: column; }
+  .section-heading-row { display: block; order: 1; margin-bottom: 20px; }
   .project-intro { margin: 25px 0 0; }
-  .project-grid { grid-template-columns: 1fr; gap: 29px; }
+  .projects-more { order: 2; justify-content: center; margin: 0 0 26px; }
+  .projects-more .pill-button-light { min-height: 72px; padding-left: 30px; background: var(--accent); color: #fff; font-size: 17px; box-shadow: 0 10px 28px rgba(255,91,0,.24); }
+  .projects-more .pill-button-light i { width: 58px; height: 58px; background: #fff; color: var(--accent); }
+  .project-grid { order: 3; display: flex; gap: 14px; margin-inline: -20px; overflow-x: auto; padding: 0 20px 12px; scroll-snap-type: x mandatory; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .project-grid::-webkit-scrollbar { display: none; }
+  .project-card { flex: 0 0 min(86vw, 430px); scroll-snap-align: start; }
   .project-art { aspect-ratio: 1.07; }
   .gallery-arrow { width: 42px; height: 42px; }
   .gallery-thumbs button { width: 58px; height: 58px; }
