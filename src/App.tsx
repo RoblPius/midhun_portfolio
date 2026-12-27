@@ -4,6 +4,8 @@ import {
   ArrowUpRight,
   Check,
   ChevronUp,
+  FileText,
+  Instagram,
   Linkedin,
   Menu,
   Sparkle,
@@ -32,6 +34,12 @@ const homeProjectIds = ['alpha-sox', 'movie', 'artwork'];
 const homeThirdImage = '/images/home-third.webp';
 
 const tapeWords = ['BRANDING', 'POSTER DESIGN', 'APPAREL DESIGN'];
+
+const contactLinks = {
+  instagram: '',
+  linkedin: '',
+  resume: '',
+};
 
 const headlines: [string, string][] = [
   ['Creative', 'Designer.'],
@@ -305,7 +313,9 @@ function Home() {
           <div className="footer-bar">
             <p>© {new Date().getFullYear()} Midhun PD</p>
             <div className="footer-links">
-              <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><Linkedin /> LinkedIn</a>
+              <a href={contactLinks.instagram || undefined} target="_blank" rel="noreferrer"><Instagram /> Instagram <ArrowUpRight /></a>
+              <a href={contactLinks.linkedin || undefined} target="_blank" rel="noreferrer"><Linkedin /> LinkedIn <ArrowUpRight /></a>
+              <a href={contactLinks.resume || undefined} target="_blank" rel="noreferrer"><FileText /> Résumé (PDF) <ArrowUpRight /></a>
               <a href="#home">Back to top <ChevronUp /></a>
             </div>
           </div>

@@ -225,6 +225,7 @@ h2 span { color: var(--muted); }
   .gallery-thumbs button { width: 58px; height: 58px; }
   .footer-grid { grid-template-columns: 1fr; gap: 48px; }
   .footer-copy h2 { font-size: clamp(50px, 15vw, 82px); }
+  .footer-copy h2 span { color: #fff; }
   .footer-bar { align-items: flex-start; flex-direction: column; }
   .footer-links { flex-wrap: wrap; }
   .section-dots { display: none; }
