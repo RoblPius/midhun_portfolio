@@ -8,7 +8,7 @@ function parse(hash: string): Route {
   return { page: 'home' };
 }
 
-/** Navigate to a hash route, e.g. go('work') or go('work/alpha-sox'). */
+/** Navigate to a hash route, e.g. go('work') or go('work/alpha-dox'). */
 export function go(path: string) {
   window.location.hash = path.startsWith('#') ? path : `#/${path}`;
 }

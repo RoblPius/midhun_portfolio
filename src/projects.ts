@@ -83,7 +83,7 @@ export const projects: Project[] = [
     ]
   },
   {
-    "id": "alpha-sox",
+    "id": "alpha-dox",
     "title": "Alpha Dox",
     "category": "Pet food campaign",
     "year": "",
@@ -773,18 +773,12 @@ export const projects: Project[] = [
       "h": 1800
     },
     "images": [
-      {
-        "src": "/images/projects/artwork/01.webp",
-        "thumb": "/images/projects/artwork/01-t.webp",
-        "w": 1800,
-        "h": 1800
-      },
-      {
-        "src": "/images/projects/artwork/02.webp",
-        "thumb": "/images/projects/artwork/02-t.webp",
-        "w": 1012,
-        "h": 1800
-      },
+      // {
+      //   "src": "/images/projects/artwork/02.webp",
+      //   "thumb": "/images/projects/artwork/02-t.webp",
+      //   "w": 1012,
+      //   "h": 1800
+      // },
       {
         "src": "/images/projects/artwork/03.webp",
         "thumb": "/images/projects/artwork/03-t.webp",
@@ -827,72 +821,72 @@ export const projects: Project[] = [
         "w": 1800,
         "h": 1800
       },
-      {
-        "src": "/images/projects/artwork/10.webp",
-        "thumb": "/images/projects/artwork/10-t.webp",
-        "w": 1440,
-        "h": 1800
-      },
+      // {
+      //   "src": "/images/projects/artwork/10.webp",
+      //   "thumb": "/images/projects/artwork/10-t.webp",
+      //   "w": 1440,
+      //   "h": 1800
+      // },
       {
         "src": "/images/projects/artwork/11.webp",
         "thumb": "/images/projects/artwork/11-t.webp",
         "w": 1800,
         "h": 1800
       },
-      {
-        "src": "/images/projects/artwork/12.webp",
-        "thumb": "/images/projects/artwork/12-t.webp",
-        "w": 1080,
-        "h": 1380
-      },
-      {
-        "src": "/images/projects/artwork/13.webp",
-        "thumb": "/images/projects/artwork/13-t.webp",
-        "w": 1080,
-        "h": 1380
-      },
-      {
-        "src": "/images/projects/artwork/14.webp",
-        "thumb": "/images/projects/artwork/14-t.webp",
-        "w": 1080,
-        "h": 1380
-      },
-      {
-        "src": "/images/projects/artwork/15.webp",
-        "thumb": "/images/projects/artwork/15-t.webp",
-        "w": 1080,
-        "h": 1380
-      },
-      {
-        "src": "/images/projects/artwork/16.webp",
-        "thumb": "/images/projects/artwork/16-t.webp",
-        "w": 1080,
-        "h": 1380
-      },
-      {
-        "src": "/images/projects/artwork/17.webp",
-        "thumb": "/images/projects/artwork/17-t.webp",
-        "w": 1080,
-        "h": 1380
-      },
-      {
-        "src": "/images/projects/artwork/18.webp",
-        "thumb": "/images/projects/artwork/18-t.webp",
-        "w": 1080,
-        "h": 1380
-      },
+      // {
+      //   "src": "/images/projects/artwork/12.webp",
+      //   "thumb": "/images/projects/artwork/12-t.webp",
+      //   "w": 1080,
+      //   "h": 1380
+      // },
+      // {
+      //   "src": "/images/projects/artwork/13.webp",
+      //   "thumb": "/images/projects/artwork/13-t.webp",
+      //   "w": 1080,
+      //   "h": 1380
+      // },
+      // {
+      //   "src": "/images/projects/artwork/14.webp",
+      //   "thumb": "/images/projects/artwork/14-t.webp",
+      //   "w": 1080,
+      //   "h": 1380
+      // },
+      // {
+      //   "src": "/images/projects/artwork/15.webp",
+      //   "thumb": "/images/projects/artwork/15-t.webp",
+      //   "w": 1080,
+      //   "h": 1380
+      // },
+      // {
+      //   "src": "/images/projects/artwork/16.webp",
+      //   "thumb": "/images/projects/artwork/16-t.webp",
+      //   "w": 1080,
+      //   "h": 1380
+      // },
+      // {
+      //   "src": "/images/projects/artwork/17.webp",
+      //   "thumb": "/images/projects/artwork/17-t.webp",
+      //   "w": 1080,
+      //   "h": 1380
+      // },
+      // {
+      //   "src": "/images/projects/artwork/18.webp",
+      //   "thumb": "/images/projects/artwork/18-t.webp",
+      //   "w": 1080,
+      //   "h": 1380
+      // },
       {
         "src": "/images/projects/artwork/19.webp",
         "thumb": "/images/projects/artwork/19-t.webp",
         "w": 1080,
         "h": 1380
       },
-      {
-        "src": "/images/projects/artwork/20.webp",
-        "thumb": "/images/projects/artwork/20-t.webp",
-        "w": 1000,
-        "h": 1000
-      },
+      // {
+      //   "src": "/images/projects/artwork/20.webp",
+      //   "thumb": "/images/projects/artwork/20-t.webp",
+      //   "w": 1000,
+      //   "h": 1000
+      // },
       {
         "src": "/images/projects/artwork/21.webp",
         "thumb": "/images/projects/artwork/21-t.webp",
@@ -905,13 +899,13 @@ export const projects: Project[] = [
         "w": 1200,
         "h": 1500
       },
-      {
-        "src": "/images/projects/artwork/23.webp",
-        "thumb": "/images/projects/artwork/23-t.webp",
-        "w": 1350,
-        "h": 1800,
-        "cutout": "dark"
-      },
+      // {
+      //   "src": "/images/projects/artwork/23.webp",
+      //   "thumb": "/images/projects/artwork/23-t.webp",
+      //   "w": 1350,
+      //   "h": 1800,
+      //   "cutout": "dark"
+      // },
       {
         "src": "/images/projects/artwork/24.webp",
         "thumb": "/images/projects/artwork/24-t.webp",
@@ -941,13 +935,13 @@ export const projects: Project[] = [
         "thumb": "/images/projects/artwork/28-t.webp",
         "w": 1800,
         "h": 1800
-      },
-      {
-        "src": "/images/projects/artwork/29.webp",
-        "thumb": "/images/projects/artwork/29-t.webp",
-        "w": 1080,
-        "h": 1380
       }
+      //   {
+      //     "src": "/images/projects/artwork/29.webp",
+      //     "thumb": "/images/projects/artwork/29-t.webp",
+      //     "w": 1080,
+      //     "h": 1380
+      //   }
     ]
   }
 ];

@@ -5,7 +5,6 @@ import {
   Check,
   ChevronUp,
   FileText,
-  Instagram,
   Linkedin,
   Menu,
   Sparkle,
@@ -30,14 +29,14 @@ const logos: Logo[] = [
 ];
 
 // The three projects shown on the home page, in order
-const homeProjectIds = ['alpha-sox', 'movie', 'artwork'];
+const homeProjectIds = ['alpha-dox', 'movie', 'artwork'];
 const homeThirdImage = '/images/home-third.webp';
 
-const tapeWords = ['BRANDING', 'POSTER DESIGN', 'APPAREL DESIGN'];
+const tapeWords = ['BRANDING', 'POSTER DESIGN', 'APPAREL DESIGN', 'ILLUSTRATION', 'TYPOGRAPHY', 'VISUAL DESIGN', 'SOCIAL MEDIA', 'DIGITAL DESIGN', 'PRINT DESIGN', 'FILM KEY ART'];
 
 const contactLinks = {
-  instagram: '',
   linkedin: '',
+  behance: '',
   resume: '',
 };
 
@@ -45,6 +44,10 @@ const headlines: [string, string][] = [
   ['Creative', 'Designer.'],
   ['Brand', 'Designer.'],
   ['Typography', 'Artist.'],
+  //['Logo', 'Design.'],
+  //['Film Key', 'Art.'],
+  //['Social Media', 'Creative.'],
+  //['Digital', 'Illustration.'],
   ['Visual ', 'Designer.'],
   ['Print', 'Designer.'],
 ];
@@ -72,6 +75,7 @@ function ButtonLink({ children, light = false }: { children: string; light?: boo
 function Home() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeSection, setActiveSection] = useState('home');
+  const [spotlightEnabled, setSpotlightEnabled] = useState(false);
   const [messageStatus, setMessageStatus] = useState('');
   const [serviceIndex, setServiceIndex] = useState(0);
   const spotlightRef = useRef<HTMLDivElement>(null);
@@ -117,6 +121,8 @@ function Home() {
         current = 'contact';
       }
       setActiveSection(current);
+      const contact = sections.find((section) => section.id === 'contact');
+      setSpotlightEnabled(current === 'projects' && Boolean(contact && contact.getBoundingClientRect().top >= window.innerHeight));
     };
 
     window.addEventListener('scroll', updateActiveSection, { passive: true });
@@ -145,7 +151,7 @@ function Home() {
   };
 
   return (
-    <div className={`site-shell${activeSection === 'projects' ? ' spotlight-on' : ''}`}>
+    <div className={`site-shell${spotlightEnabled ? ' spotlight-on' : ''}`}>
       <div className="cursor-spotlight" ref={spotlightRef} aria-hidden="true" />
       <div className="hero-frame">
         <header className="hero" id="home">
@@ -297,6 +303,11 @@ function Home() {
               <p className="section-kicker">Have a good idea?</p>
               <h2>Let’s build<br />something<br /><span>meaningful.</span></h2>
               <a className="email-link" href="mailto:hello@midhunpd.com">hello@midhunpd.com <ArrowUpRight /></a>
+              <nav className="footer-links footer-socials" aria-label="Social links and résumé">
+                <a href={contactLinks.linkedin || undefined} target="_blank" rel="noreferrer"><Linkedin /> LinkedIn <ArrowUpRight /></a>
+                <a href={contactLinks.behance || undefined} target="_blank" rel="noreferrer"><span className="behance-mark" aria-hidden="true">Be</span> Behance <ArrowUpRight /></a>
+                <a href={contactLinks.resume || undefined} target="_blank" rel="noreferrer"><FileText /> Résumé (PDF) <ArrowUpRight /></a>
+              </nav>
             </div>
             <form className="contact-form" onSubmit={handleSubmit}>
               <div className="form-header">
@@ -313,9 +324,6 @@ function Home() {
           <div className="footer-bar">
             <p>© {new Date().getFullYear()} Midhun PD</p>
             <div className="footer-links">
-              <a href={contactLinks.instagram || undefined} target="_blank" rel="noreferrer"><Instagram /> Instagram <ArrowUpRight /></a>
-              <a href={contactLinks.linkedin || undefined} target="_blank" rel="noreferrer"><Linkedin /> LinkedIn <ArrowUpRight /></a>
-              <a href={contactLinks.resume || undefined} target="_blank" rel="noreferrer"><FileText /> Résumé (PDF) <ArrowUpRight /></a>
               <a href="#home">Back to top <ChevronUp /></a>
             </div>
           </div>

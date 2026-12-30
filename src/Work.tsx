@@ -83,7 +83,7 @@ function ProjectBody({ project, titleDelay = 0.25 }: { project: Project; titleDe
         <p className="w-proj__desc">{project.description}</p>
       </div>
       {project.model && <TeeShowcase key={project.id} w={project.model.w} h={project.model.h} />}
-      <div className="w-masonry" ref={gridRef}>
+      <div className={`w-masonry${project.id === 'alpha-dox' ? ' w-masonry--alpha-dox' : ''}`} ref={gridRef}>
         {project.images.map((img, index) => (
           <button
             type="button"
