@@ -351,44 +351,63 @@ export const projects: Project[] = [
     "category": "Apparel branding",
     "year": "",
     "preset": "reveal",
-    "description": "A lettering-led identity for an apparel label, shown on tote and shopping bags.",
+    "description": "A lettering-led identity for an apparel label, carried across stickers, woven labels, bags and caps.",
     "role": "",
     "tools": [],
     "cover": {
-      "src": "/images/projects/backtrack/03.webp",
-      "thumb": "/images/projects/backtrack/03-t.webp",
+      "src": "/images/projects/backtrack/01.webp",
+      "thumb": "/images/projects/backtrack/01-t.webp",
       "w": 1800,
-      "h": 1588,
-      "cutout": "dark"
+      "h": 1800
     },
     "images": [
       {
         "src": "/images/projects/backtrack/01.webp",
         "thumb": "/images/projects/backtrack/01-t.webp",
-        "w": 1200,
-        "h": 1800,
-        "cutout": "light"
+        "w": 1800,
+        "h": 1800
       },
       {
         "src": "/images/projects/backtrack/02.webp",
         "thumb": "/images/projects/backtrack/02-t.webp",
-        "w": 1200,
-        "h": 1800,
-        "cutout": "dark"
+        "w": 1800,
+        "h": 1800
       },
       {
         "src": "/images/projects/backtrack/03.webp",
         "thumb": "/images/projects/backtrack/03-t.webp",
         "w": 1800,
-        "h": 1588,
-        "cutout": "dark"
+        "h": 1800
       },
       {
         "src": "/images/projects/backtrack/04.webp",
         "thumb": "/images/projects/backtrack/04-t.webp",
         "w": 1800,
-        "h": 1588,
-        "cutout": "light"
+        "h": 1800
+      },
+      {
+        "src": "/images/projects/backtrack/05.webp",
+        "thumb": "/images/projects/backtrack/05-t.webp",
+        "w": 1800,
+        "h": 1800
+      },
+      {
+        "src": "/images/projects/backtrack/06.webp",
+        "thumb": "/images/projects/backtrack/06-t.webp",
+        "w": 1800,
+        "h": 1800
+      },
+      {
+        "src": "/images/projects/backtrack/07.webp",
+        "thumb": "/images/projects/backtrack/07-t.webp",
+        "w": 1800,
+        "h": 1800
+      },
+      {
+        "src": "/images/projects/backtrack/08.webp",
+        "thumb": "/images/projects/backtrack/08-t.webp",
+        "w": 1800,
+        "h": 1800
       }
     ],
     "parent": "branding"
@@ -399,77 +418,63 @@ export const projects: Project[] = [
     "category": "Hospitality identity",
     "year": "",
     "preset": "field",
-    "description": "Gold-on-black identity and key visuals for a luxury hotel brand.",
+    "description": "Gold-foil identity for a luxury hotel brand, carried across robes, slippers, cutlery, napkins and door hangers.",
     "role": "",
     "tools": [],
     "cover": {
-      "src": "/images/projects/avira/05.webp",
-      "thumb": "/images/projects/avira/05-t.webp",
+      "src": "/images/projects/avira/brand-04.webp",
+      "thumb": "/images/projects/avira/brand-04-t.webp",
       "w": 1800,
-      "h": 1315,
-      "cutout": "dark"
+      "h": 1800
     },
     "images": [
       {
-        "src": "/images/projects/avira/01.webp",
-        "thumb": "/images/projects/avira/01-t.webp",
-        "w": 1088,
-        "h": 1598
-      },
-      {
-        "src": "/images/projects/avira/02.webp",
-        "thumb": "/images/projects/avira/02-t.webp",
-        "w": 1088,
-        "h": 1598
-      },
-      {
-        "src": "/images/projects/avira/03.webp",
-        "thumb": "/images/projects/avira/03-t.webp",
+        "src": "/images/projects/avira/brand-01.webp",
+        "thumb": "/images/projects/avira/brand-01-t.webp",
         "w": 1800,
-        "h": 1315,
-        "cutout": "dark"
+        "h": 1800
       },
       {
-        "src": "/images/projects/avira/04.webp",
-        "thumb": "/images/projects/avira/04-t.webp",
+        "src": "/images/projects/avira/brand-03.webp",
+        "thumb": "/images/projects/avira/brand-03-t.webp",
         "w": 1800,
-        "h": 1315,
-        "cutout": "dark"
+        "h": 1800
       },
       {
-        "src": "/images/projects/avira/05.webp",
-        "thumb": "/images/projects/avira/05-t.webp",
+        "src": "/images/projects/avira/brand-02.webp",
+        "thumb": "/images/projects/avira/brand-02-t.webp",
         "w": 1800,
-        "h": 1315,
-        "cutout": "dark"
+        "h": 1800
       },
       {
-        "src": "/images/projects/avira/06.webp",
-        "thumb": "/images/projects/avira/06-t.webp",
-        "w": 1443,
-        "h": 1800,
-        "cutout": "light"
-      },
-      {
-        "src": "/images/projects/avira/07.webp",
-        "thumb": "/images/projects/avira/07-t.webp",
+        "src": "/images/projects/avira/brand-04.webp",
+        "thumb": "/images/projects/avira/brand-04-t.webp",
         "w": 1800,
-        "h": 1144,
-        "cutout": "light"
+        "h": 1800
       },
       {
-        "src": "/images/projects/avira/08.webp",
-        "thumb": "/images/projects/avira/08-t.webp",
+        "src": "/images/projects/avira/brand-05.webp",
+        "thumb": "/images/projects/avira/brand-05-t.webp",
         "w": 1800,
-        "h": 1144,
-        "cutout": "light"
+        "h": 1800
       },
       {
-        "src": "/images/projects/avira/09.webp",
-        "thumb": "/images/projects/avira/09-t.webp",
+        "src": "/images/projects/avira/brand-06.webp",
+        "thumb": "/images/projects/avira/brand-06-t.webp",
         "w": 1800,
-        "h": 1315,
-        "cutout": "dark"
+        "h": 1800
+      },
+      {
+        "src": "/images/projects/avira/brand-07.webp",
+        "thumb": "/images/projects/avira/brand-07-t.webp",
+        "w": 1800,
+        "h": 1800
+      },
+      {
+        "src": "/images/projects/avira/brand-08.webp",
+        "thumb": "/images/projects/avira/brand-08-t.webp",
+        "w": 1800,
+        "h": 1800
       }
     ],
     "parent": "branding"
